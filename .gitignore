@@ -1,0 +1,37 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+logs/
+data/emails.json
+data/finance.json
+data/reports/
+*.lock
+celerybeat-schedule
+celerybeat.pid
+
+
+.env.example
+virtual.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Build folders
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
