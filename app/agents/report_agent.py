@@ -15,15 +15,16 @@ from app.storage import file_store
 from app.utils.logger import app_logger
 
 
+
 _SYSTEM_PROMPT = """
 You are a senior financial analyst writing internal reports.
 You will receive a JSON array of financial email records.
 Write a clear, concise markdown report that includes:
 
-1. **Executive Summary** – key numbers and highlights
-2. **Transactions Breakdown** – by category with totals
-3. **Fraud / Risk Alerts** – flag any suspicious items
-4. **Insights & Recommendations** – actionable bullet points
+1. **Executive Summary** key numbers and highlights
+2. **Transactions Breakdown**  by category with totals
+3. **Fraud / Risk Alerts**  flag any suspicious items
+4. **Insights & Recommendations**  actionable bullet points
 
 Use markdown formatting. Be precise and professional.
 """.strip()

@@ -42,7 +42,7 @@ class Settings(BaseSettings):
     # App
     app_env: str = "development"
     log_level: str = "INFO"
-    poll_interval_seconds: int = 90
+    poll_interval_seconds: int = 70
 
     # Storage paths
     data_dir: Path = BASE_DIR / "data"
@@ -51,6 +51,7 @@ class Settings(BaseSettings):
     emails_file: Path = BASE_DIR / "data" / "emails.json"
     finance_file: Path = BASE_DIR / "data" / "finance.json"
     log_file: Path = BASE_DIR / "logs" / "app.log"
+    file_registry_path: str = "data/expected_files.txt"
 
     def ensure_dirs(self) -> None:
         for d in [self.data_dir, self.logs_dir, self.reports_dir]:

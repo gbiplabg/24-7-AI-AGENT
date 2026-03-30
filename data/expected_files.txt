@@ -1,0 +1,8 @@
+invoice_jan_2025.pdf
+payroll_q1.xlsx
+report_summary.docx
+bank_statement_feb.pdf
+lunch_lunch.csv
+presentation_pitch.pptx
+hr_policy_update.docx
+product_catalog_spring2025.pdf
